@@ -8,10 +8,10 @@ public class  array {
         int c1=0;
         int r2=0;
         int c2=0;
-        System.out.println("Enter the number of rows and columns for the first matrix:");
+        System.out.println("Enter the number of rows and columns for the first matrix: ");
         r1=input.nextInt();
         c1=input.nextInt();
-        System.out.println("Enter the number of rows and columns for the second matrix:");
+        System.out.println("Enter the number of rows and columns for the second matrix: ");
         r2=input.nextInt();
         c2=input.nextInt();
         if(c1!=r2){
